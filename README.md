@@ -2,7 +2,7 @@
 
 Welcome to my Pandas learning journey!
 
-This repository contains my notes, examples, and hands-on practice while learning Pandas, one of the most powerful Python libraries for data analysis and manipulation.
+This repository documents my hands-on learning of Pandas, one of the most powerful Python libraries for data analysis, data manipulation, and preprocessing.
 
 ## 📚 Topics Covered
 
@@ -18,8 +18,8 @@ This repository contains my notes, examples, and hands-on practice while learnin
 
 * Creating DataFrames
 * Accessing Rows and Columns
-* Selecting Data
-* Filtering Data
+* Data Selection
+* Data Filtering
 * DataFrame Attributes
 
 ### ✅ Missing Data Handling
@@ -29,7 +29,7 @@ This repository contains my notes, examples, and hands-on practice while learnin
 * Filling Missing Data
 * Dropping Missing Values
 
-### ✅ GroupBy and Aggregation
+### ✅ GroupBy & Aggregation
 
 * Grouping Data
 * Aggregate Functions
@@ -37,7 +37,7 @@ This repository contains my notes, examples, and hands-on practice while learnin
 * Count, Median, Standard Deviation
 * Custom Aggregations
 
-### ✅ Merging, Joining and Concatenation
+### ✅ Merging, Joining & Concatenation
 
 * Concatenating DataFrames
 * Merge Operations
@@ -45,6 +45,27 @@ This repository contains my notes, examples, and hands-on practice while learnin
 * Left Join
 * Right Join
 * Outer Join
+
+### ✅ Pivot Tables
+
+* Creating Pivot Tables
+* Data Summarization
+* Multi-Level Analysis
+* Aggregated Insights
+
+### ✅ Pandas Operations
+
+* Arithmetic Operations
+* String Operations
+* Apply Functions
+* Vectorized Operations
+
+### ✅ Feature Extraction
+
+* Creating New Features
+* Extracting Useful Information
+* Data Transformation
+* Data Preparation
 
 ---
 
@@ -55,6 +76,9 @@ This repository contains my notes, examples, and hands-on practice while learnin
 * `missingData.ipynb`
 * `groupByAggregation.ipynb`
 * `mergingJoiningAndConcatenation.ipynb`
+* `pivotTables.ipynb`
+* `operations.ipynb`
+* `featureExtraction.ipynb`
 
 ---
 
@@ -68,21 +92,42 @@ Pandas-Learning/
 ├── missingData.ipynb
 ├── groupByAggregation.ipynb
 ├── mergingJoiningAndConcatenation.ipynb
+├── pivotTables.ipynb
+├── operations.ipynb
+├── featureExtraction.ipynb
+├── anime.csv
 ├── README.md
 └── .gitignore
 ```
 
 ---
 
+## 🎯 Practical Dataset Analysis
+
+Worked with a real-world Anime dataset (`anime.csv`) to perform:
+
+* Feature Extraction
+* Episode Count Analysis
+* Timeline Analysis of Anime Shows
+* Data Cleaning
+* Data Filtering
+* Data Transformation
+* Data Exploration using Pandas
+
+---
+
 ## 🎯 Learning Outcomes
 
-* Learned the fundamentals of Pandas.
-* Worked with Series and DataFrames.
-* Performed data selection and filtering.
+* Learned Pandas fundamentals.
+* Worked extensively with Series and DataFrames.
+* Performed filtering, selection, and transformation operations.
 * Handled missing values efficiently.
 * Applied GroupBy and aggregation techniques.
 * Combined datasets using merge, join, and concat operations.
-* Built a strong foundation for data analysis and preprocessing.
+* Created Pivot Tables for data summarization.
+* Applied feature extraction techniques on real-world data.
+* Performed exploratory data analysis using Pandas.
+* Built a strong foundation for Data Analysis and Machine Learning.
 
 ### Key Pandas Functions Practiced
 
@@ -101,20 +146,8 @@ Pandas-Learning/
 * `agg()`
 * `merge()`
 * `concat()`
-
----
-
-## 🚀 Upcoming Topics
-
-* Pivot Tables
-* Advanced Data Operations
-
----
-
-## 🛠️ Future Projects
-
-* Data Analysis Project 1
-* Data Analysis Project 2
+* `pivot_table()`
+* `apply()`
 
 ---
 
@@ -126,16 +159,22 @@ Pandas-Learning/
 
 ---
 
-## 🎯 Next Steps
+## 🚀 Future Enhancements
 
-* Complete Pivot Tables
-* Complete Advanced Operations
-* Build Pandas Projects
-* Matplotlib
-* Seaborn
-* Data Analysis
-* Machine Learning
+* Pandas Mini Projects
+* Real-World Data Analysis Projects
+* Advanced Data Cleaning Workflows
 
 ---
 
-🚀 Pandas learning in progress. Building a strong foundation for Data Analysis, Machine Learning, and AI.
+## 🎯 Next Steps
+
+* Matplotlib
+* Seaborn
+* Statistics for Data Science
+* Machine Learning
+* Deep Learning
+
+---
+
+🚀 Pandas fundamentals completed. Applied concepts through practical dataset analysis and built a strong foundation for Data Analysis, Machine Learning, and AI.
